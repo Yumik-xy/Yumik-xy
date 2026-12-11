@@ -1,15 +1,9 @@
 ### Hi there 👋
-**Yumik-xy/Yumik-xy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-I'm emm a student, a man full of infinite love for the unknown。
+Android / Kotlin developer.
 
-- 🔭 I’m currently studying on Qindao
-- 🌱 I’m currently learning Matlab/Android ...
-- 💬 Learn about my blog: https://blog.yumik.top/ (Welcome to my blog！😘)
-- 📫 My E-mail: 1442198779@qq.com
-- 🔧 My Power Tools:
+Currently building [YumikBoard](https://github.com/Yumik-xy/YumikBoard).
 
-![editor-VS_Code](https://img.shields.io/badge/editor-VS%20Code-brightgreen)
-![editor-Android_Studio](https://img.shields.io/badge/editor-Android%20Studio-green)
-![imageHost-Alicloud_OSS](https://img.shields.io/badge/imageHost-Alicloud%20OSS-yellowgreen)
-
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
+![Compose](https://img.shields.io/badge/Jetpack%20Compose-4285F4?logo=jetpackcompose&logoColor=white)
